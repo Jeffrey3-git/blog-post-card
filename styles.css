@@ -1,0 +1,45 @@
+body {
+    background-color: aqua;
+    display: flex;
+    justify-content: center;
+}
+
+.blog-post-card {
+    background-color: antiquewhite;
+    border-radius: 50px;
+    width: 300px;
+    text-align: center;
+    overflow: hidden;
+}
+
+.post-img {
+    width: 100%;
+    border-bottom: 10px dotted blueviolet;
+}
+
+.post-content {
+    padding: 20px;
+}
+
+.post-title {
+    color: coral;
+}
+
+.post-excerpt {
+    color: purple;
+}
+
+.read-more {
+    color: azure;
+    background-color: blue;
+    margin: 2px;
+    padding: 3px;
+    border-radius: 5px;
+    display: inline-block;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.read-more:hover {
+    background-color: green;
+}
